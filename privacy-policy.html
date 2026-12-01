@@ -12,46 +12,59 @@
 </head>
 <body>
 <h1>Política de privacidad de Caballitos Fuertes</h1>
-<p>Última actualización: 15 de noviembre de 2026</p>
-<p>Caballitos Fuertes (paquete <code>com.iheii.caballitosfuertes</code>) es un juego de estrategia por turnos. Esta política explica qué datos usa el juego, para qué y cómo puedes controlarlos.</p>
+<p>Última actualización: 1 de diciembre de 2026</p>
+<p>Caballitos Fuertes (paquete <code>com.iheii.caballitosfuertes</code>), de IHeiI, es un juego de estrategia por turnos. Esta política explica qué datos usa el juego, para qué y cómo puedes controlarlos.</p>
+<p><a href="#eliminar-cuenta">Cómo eliminar tu cuenta y tus datos</a></p>
 
 <h2>1. Datos que se guardan solo en tu teléfono</h2>
-<p>Tu progreso (historia, estrellas, zanahorias, sombreros, colores, medallas y estadísticas) y tus ajustes se guardan en tu teléfono. Si no inicias sesión, el juego no envía tu progreso a ningún servidor.</p>
+<p>Tu progreso (historia, estrellas, zanahorias, sombreros, colores, medallas y estadísticas) y tus ajustes se guardan en tu teléfono. Se puede jugar sin iniciar sesión.</p>
 
-<h2>2. Inicio de sesión con Google (opcional)</h2>
-<p>Si inicias sesión, el juego usa Firebase Authentication y Google Play Games Services y recibe de Google tu identificador de usuario, tu nombre público y tu correo electrónico. Con ellos:</p>
+<h2>2. Cuenta de Google y copia en la nube (opcional)</h2>
+<p>Si inicias sesión con Google en «Cuenta y nube», el juego usa Firebase Authentication y recibe de Google tu identificador de usuario, tu nombre público y tu correo electrónico. Guardamos una copia de tu progreso en Firebase Cloud Firestore, en un único documento ligado a tu identificador, para que puedas recuperarlo en otro teléfono. Las reglas de seguridad permiten que solo tú leas y escribas ese documento. No vemos ni guardamos tu contraseña. Puedes cerrar sesión cuando quieras.</p>
+
+<h2>3. Google Play Games (logros y clasificación)</h2>
+<p>Play Games funciona aparte de la cuenta de la nube. Si usas Play Games en tu teléfono, el juego puede iniciar su sesión automáticamente al abrirse (o cuando tocas «Entrar en Play Games») y envía a Google tus logros desbloqueados y tu puntuación de progreso. Google los muestra en tus logros y en la clasificación según los ajustes de privacidad de tu perfil de Play Games, que puedes cambiar o borrar en la app Google Play Juegos.</p>
+
+<h2>4. Partidas en línea (opcional)</h2>
+<p>«Jugar en línea» necesita iniciar sesión con Google. Las partidas son por código de sala, para jugar con amigos. Para que funcionen, guardamos en Firebase (Cloud Firestore y Realtime Database):</p>
 <ul>
-  <li>Guardamos una copia de tu progreso en Firebase Cloud Firestore, en un único documento ligado a tu identificador, para que puedas recuperarlo en otro teléfono. Las reglas de seguridad permiten que solo tú leas y escribas ese documento.</li>
-  <li>Enviamos tu puntuación y los logros que desbloqueas a Google Play Games, que los muestra en el ranking y en tus logros.</li>
+  <li>tu identificador de usuario;</li>
+  <li>tu nombre de jugador (normalmente tu primer nombre de la cuenta de Google), que <strong>ven las demás personas de la sala</strong>. Se envía junto con tus datos de conexión, se retira al salir y <strong>no se guarda en el registro de la sala ni en los mensajes</strong>, donde apareces como «Jugador 1», «Jugador 2», etc.;</li>
+  <li>los datos de la sala (código, mapa, estado y lista de jugadores);</li>
+  <li>los mensajes de la partida (entrada a la sala, jugadas, burlas del juego y estado de la partida), que se envían a los demás jugadores de la sala;</li>
+  <li>tu conexión a la sala y la posición y puntería en vivo durante tu turno.</li>
 </ul>
-<p>No vemos ni guardamos tu contraseña. Puedes cerrar sesión en cualquier momento desde Extras &gt; Cuenta y nube.</p>
+<p>No hay chat de texto libre ni emparejamiento con desconocidos. Los datos de conexión (incluido tu nombre) y en vivo se retiran al desconectarte o al cerrar la sala. Los datos de salas y mensajes pueden conservarse en el servidor hasta que se borren; puedes borrar los tuyos eliminando tu cuenta o pidiéndolo (apartado 8).</p>
+<p>Las versiones 1.5 y anteriores sí guardaban el nombre de jugador: si juegas o jugaste en línea con una de ellas, tu nombre puede estar en el registro y los mensajes de esas salas.</p>
 
-<h2>3. Anuncios</h2>
-<p>El juego muestra anuncios de Google AdMob: un banner en los menús, un anuncio a pantalla completa cada ciertas partidas y, solo si tú lo pides, anuncios con recompensa (zanahorias de oro). Para ello AdMob puede recoger y usar el identificador de publicidad de tu dispositivo, tu dirección IP, información del dispositivo y datos de uso de la app, con fines de publicidad y medición. En los países donde la ley lo exige, el juego muestra primero un formulario de consentimiento de Google. Puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android, y limitar los anuncios personalizados en Ajustes de Google &gt; Anuncios.</p>
-<p>Más información: <a href="https://policies.google.com/technologies/ads">cómo usa Google los datos de los anuncios</a>.</p>
+<h2>5. Multijugador local y compartir</h2>
+<p>El modo de varios jugadores por WiFi funciona en la red local, no pasa por internet y no usa tu ubicación; tu nombre de jugador se muestra a quienes juegan en esa red. Si usas los botones de compartir, el texto o la captura se envían solo a la app que tú elijas.</p>
 
-<h2>4. Compra «Quitar anuncios»</h2>
-<p>La compra se hace con Google Play. El juego solo sabe si la compra se realizó (para quitar los anuncios); no recibe ni guarda tus datos de pago, que gestiona Google.</p>
+<h2>6. Anuncios y compra</h2>
+<p>El juego muestra anuncios de Google AdMob: un banner en los menús, un anuncio a pantalla completa cada ciertas partidas y, solo si tú lo pides, anuncios con recompensa. Para ello el SDK de anuncios de Google recoge y comparte tu dirección IP (que puede indicar tu ubicación aproximada), tus interacciones con la app y los anuncios, información de diagnóstico (por ejemplo, fallos y rendimiento) e identificadores del dispositivo, como el identificador de publicidad, con fines de publicidad, medición y prevención del fraude. En los países donde la ley lo exige, se pide tu consentimiento con un formulario de Google. Puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android. Más información: <a href="https://policies.google.com/technologies/ads">cómo usa Google los datos de los anuncios</a>.</p>
+<p>La compra «Quitar anuncios» se hace con Google Play. El juego solo sabe si la compra se realizó; no recibe ni guarda tus datos de pago.</p>
 
-<h2>5. Multijugador local</h2>
-<p>El modo de varios jugadores por WiFi funciona en la red local, no pasa por internet y no usa tu ubicación.</p>
+<h2>7. Con quién se comparten los datos y seguridad</h2>
+<p>No vendemos tus datos. Los tratan los servicios de Google indicados (Firebase, Google Play Games, AdMob y Google Play), según <a href="https://policies.google.com/privacy">su política de privacidad</a>, y las demás personas de tu sala ven lo indicado en el apartado 4. Los datos viajan cifrados por internet.</p>
 
-<h2>6. Con quién se comparten los datos</h2>
-<p>No vendemos tus datos. Solo los tratan los servicios de Google indicados (Firebase, Google Play Games, AdMob y Google Play), según su propia política: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2 id="eliminar-cuenta">8. Cómo eliminar tu cuenta y tus datos</h2>
+<p><strong>Desde el juego:</strong> Extras &gt; Cuenta y nube &gt; Eliminar cuenta. Google te pedirá confirmar tu cuenta. Se borran: tu copia del progreso en la nube, las salas en línea que creaste con sus mensajes, los mensajes que enviaste en otras salas y tu cuenta del juego (Firebase Authentication). Es irreversible.</p>
+<p><strong>Sin el juego (solicitud web):</strong> escribe a <a href="mailto:juan_120_toni@infinitummail.com?subject=Eliminar%20mi%20cuenta%20de%20Caballitos%20Fuertes">juan_120_toni@infinitummail.com</a> con el asunto «Eliminar mi cuenta de Caballitos Fuertes», desde el correo de la cuenta de Google con la que entraste (o indicando cuál es). Borraremos la cuenta y los datos asociados en un máximo de 30 días y te lo confirmaremos.</p>
+<p><strong>Qué puede quedar:</strong> tu identificador puede seguir apareciendo en el registro de salas creadas por otras personas y, si jugaste con la versión 1.5 o anterior, también tu nombre de jugador; pídelo por correo y también lo borraremos. Se conserva en tu teléfono tu progreso (se borra al desinstalar el juego o borrar sus datos). Los logros y puntuaciones de Play Games se gestionan en tu perfil de Google Play Juegos. Los datos que Google trate por su cuenta (anuncios, compras) se rigen por su política.</p>
 
-<h2>7. Cuánto tiempo se conservan y cómo borrarlos</h2>
-<p>Tu progreso en la nube se conserva mientras uses el juego. Para pedir que se borre tu documento y tus datos de nuestros servicios, escribe al correo de contacto indicando la cuenta de Google con la que iniciaste sesión; lo haremos en un plazo razonable. Los datos de tu teléfono se borran al desinstalar el juego.</p>
+<h2>9. Cuánto tiempo se conservan</h2>
+<p>La copia en la nube y la cuenta se conservan mientras no las elimines. Los datos de salas en línea, hasta que se borren o lo pidas.</p>
 
-<h2>8. Menores</h2>
+<h2>10. Menores</h2>
 <p>El juego no está dirigido a niños menores de 13 años y no recoge de forma intencionada datos de ellos.</p>
 
-<h2>9. Cambios</h2>
-<p>Si esta política cambia, se publicará aquí con una nueva fecha.</p>
-
-<h2>10. Contacto</h2>
-<p><a href="mailto:juan_120_toni@infinitummail.com">juan_120_toni@infinitummail.com</a></p>
+<h2>11. Cambios y contacto</h2>
+<p>Si esta política cambia, se publicará aquí con una nueva fecha. Contacto: <a href="mailto:juan_120_toni@infinitummail.com">juan_120_toni@infinitummail.com</a></p>
 
 <hr>
-<p lang="en"><strong>English summary.</strong> Caballitos Fuertes keeps your progress on your device. If you choose to sign in with Google, a copy of your progress is stored in Firebase Cloud Firestore and your score and achievements are sent to Google Play Games. The game shows Google AdMob ads (banner in menus, interstitial between matches, optional rewarded ads); AdMob may use your advertising ID, IP address and device information, with a consent form where required. A one-time purchase removes ads and is handled by Google Play. We do not sell your data. To request deletion, write to <a href="mailto:juan_120_toni@infinitummail.com">juan_120_toni@infinitummail.com</a>.</p>
+<div lang="en">
+<p><strong>English summary.</strong> Caballitos Fuertes keeps your progress on your device. Optional Google sign-in stores a copy of your progress in Firebase. Google Play Games, independently of that sign-in, receives your achievements and score. Optional online matches (by room code) store your user ID, room data and match messages in Firebase. Your player name is shown to others in the room while you are connected and is removed when you leave; it is not saved in the room record or messages (versions 1.5 and earlier did save it). Google AdMob collects IP address (may indicate approximate location), app interactions, diagnostics and device identifiers for advertising, measurement and fraud prevention. Purchases are handled by Google Play. We do not sell your data.</p>
+<p><strong>Delete your account and data:</strong> in the game, Extras &gt; Account and cloud &gt; Delete account; or email <a href="mailto:juan_120_toni@infinitummail.com?subject=Delete%20my%20Caballitos%20Fuertes%20account">juan_120_toni@infinitummail.com</a> from your Google account address. We delete the cloud copy, your online rooms and messages and your game account within 30 days. Your user ID (and, if you played with version 1.5 or earlier, your player name) may remain in rooms created by other players until you ask us to remove it. Data on your phone is removed when you uninstall; Play Games data is managed in your Play Games profile.</p>
+</div>
 </body>
 </html>
